@@ -20,7 +20,7 @@
 ## 目前产线
 - 酸甜的Shiranui
   - [残酷世界里的温柔厕所社区Toilet](https://toilet.vrfan.icu/)
-  - 保密中
+  - [再见所有的红绿灯-Vtuber相关线上验证码OSHIPASS](https://vrp-captcha-admin.vercel.app/)
 - 多汁的Kiyomi
   - [3cut1-editor](https://github.com/FuyuMikanLab/3cut1-editor-releases)
 - 芬芳的Setoka
